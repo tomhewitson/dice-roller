@@ -1,11 +1,36 @@
 {
   "name": "dice-roller",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A serverless API for rolling dice with support for standard dice notation and D&D-style advantage/disadvantage mechanics",
+  "main": "api/roll.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
   },
-  "author": "",
-  "license": "ISC"
+  "keywords": [
+    "dice",
+    "roller",
+    "rpg",
+    "dnd",
+    "tabletop",
+    "advantage",
+    "disadvantage",
+    "serverless",
+    "api"
+  ],
+  "author": "Dice Roller Contributors",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": [
+      "/node_modules/"
+    ],
+    "testMatch": [
+      "**/*.test.js"
+    ]
+  }
 }
